@@ -9,7 +9,7 @@ export default async function print(printer: PrintOptions): Promise<void> {
   if (!fs.existsSync(pdf)) throw "No such file";
   await printRun(
       {
-        arg: PrinterActions.PRINT,
+          arg: PrinterActions.PRINT,
       },
       printer,
   );

@@ -51,7 +51,23 @@ const config: Configuration = {
     rules: [
       {
         test: /\.ts$/,
-        use: ["ts-loader"],
+        use: [
+          {
+            loader: "swc-loader",
+            options: {
+              jsc: {
+                parser: {
+                  syntax: "typescript",
+                },
+                target: "es2022",
+              },
+              module: {
+                type: "commonjs",
+              },
+              sourceMaps: true,
+            },
+          },
+        ],
       },
     ],
   },

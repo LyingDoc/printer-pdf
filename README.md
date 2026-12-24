@@ -67,38 +67,38 @@ const {
 
 ### PDF_PRINTER_OPTIONS
 
-| 参数名         | 类型                                            | 描述              |
-|-------------|-----------------------------------------------|-----------------|
-| printer     | string                                        | 打印机名称（可选）       |
-| pdf         | string                                        | 文件路径（必填）        |
+| 参数名      | 类型                                          | 描述                      |
+|-------------|-----------------------------------------------|---------------------------|
+| printer     | string                                        | 打印机名称（可选）        |
+| pdf         | string                                        | 文件路径（必填）          |
 | pages       | string                                        | 打印页面范围（可选）      |
-| subset      | [Subset](#subset)                             | 子集（可选）          |
-| orientation | [OrientationRequested](#orientationrequested) | 打印机方向（可选）       |
-| scale       | [Scaling](#scaling)                           | 缩放（可选）          |
-| monochrome  | [Chromaticity](#chromaticity)                 | 色彩打印（可选）        |
-| side        | [Sides](#sides)                               | 双面打印（可选）        |
-| bin         | [MediaTray](#mediatray)                       | 墨盒类型（可选）        |
-| paperSize   | [MediaSizeName](#mediasizename)               | 打印纸张（可选）        |
+| subset      | [Subset](#subset)                             | 子集（可选）              |
+| orientation | [OrientationRequested](#orientationrequested) | 打印机方向（可选）        |
+| scale       | [Scaling](#scaling)                           | 缩放（可选）              |
+| monochrome  | [Chromaticity](#chromaticity)                 | 色彩打印（可选）          |
+| side        | [Sides](#sides)                               | 双面打印（可选）          |
+| bin         | [MediaTray](#mediatray)                       | 墨盒类型（可选）          |
+| paperSize   | [MediaSizeName](#mediasizename)               | 打印纸张（可选）          |
 | printDialog | boolean                                       | 是否弹窗打印（默认false） |
-| copies      | number                                        | 打印份数（默认为1）      |
+| copies      | number                                        | 打印份数（默认为1）       |
 
 ### paperSizeInfoOptions
 
-| 参数名     | 类型     | 描述        |
-|---------|--------|-----------|
+| 参数名  | 类型   | 描述               |
+|---------|--------|--------------------|
 | printer | string | 打印机名称（可选） |
 
 ## 枚举类型
 
 ### <a id="mediasizename"></a>MediaSizeName（纸张大小）
 
-| 枚举值                      | 描述                       |
+| 枚举值                   | 描述                     |
 |--------------------------|--------------------------|
 | ISO_A0                   | ISO A0                   |
 | ISO_A1                   | ISO A1                   |
 | ISO_A2                   | ISO A2                   |
 | ISO_A3                   | ISO A3                   |
-| ISO_A4                   | ISO A4（默认）               |
+| ISO_A4                   | ISO A4（默认）           |
 | ISO_A5                   | ISO A5                   |
 | ISO_A6                   | ISO A6                   |
 | ISO_A7                   | ISO A7                   |
@@ -170,83 +170,83 @@ const {
 
 ### <a id="chromaticity"></a>Chromaticity（设置色彩）
 
-| 枚举值        | 描述     |
-|------------|--------|
+| 枚举值     | 描述         |
+|------------|--------------|
 | MONOCHROME | 黑白（默认） |
-| COLOR      | 色彩     |
+| COLOR      | 色彩         |
 
 ### <a id="sides"></a>Sides（设置双面打印）
 
-| 枚举值                  | 描述     |
-|----------------------|--------|
+| 枚举值               | 描述         |
+|----------------------|--------------|
 | ONE_SIDED            | 单面（默认） |
-| TWO_SIDED_LONG_EDGE  | 双面长边   |
-| TWO_SIDED_SHORT_EDGE | 双面短边   |
+| TWO_SIDED_LONG_EDGE  | 双面长边     |
+| TWO_SIDED_SHORT_EDGE | 双面短边     |
 
 ### <a id="mediatray"></a>MediaTray（墨盒类型）
 
-| 枚举值            | 描述       |
-|----------------|----------|
-| TOP            | 顶部纸匣     |
-| MIDDLE         | 中间纸匣     |
-| BOTTOM         | 底部纸匣     |
+| 枚举值         | 描述          |
+|----------------|---------------|
+| TOP            | 顶部纸匣      |
+| MIDDLE         | 中间纸匣      |
+| BOTTOM         | 底部纸匣      |
 | ENVELOPE       | 信封送纸器    |
-| MANUAL         | 手动进纸托盘   |
-| LARGE_CAPACITY | 大容量进纸器   |
+| MANUAL         | 手动进纸托盘  |
+| LARGE_CAPACITY | 大容量进纸器  |
 | MAIN           | 主纸匣 (默认) |
-| SIDE           | 侧边进纸托盘   |
+| SIDE           | 侧边进纸托盘  |
 
 ### <a id="orientationrequested"></a>OrientationRequested（设置打印机方向）
 
-| 枚举值               | 描述                      |
-|-------------------|-------------------------|
-| PORTRAIT          | 纵向: 纸张短边在上 (标准纵向)（默认）   |
+| 枚举值            | 描述                                  |
+|-------------------|---------------------------------------|
+| PORTRAIT          | 纵向: 纸张短边在上 (标准纵向)（默认） |
 | LANDSCAPE         | 横向: 纸张长边在上 (顺时针旋转 90 度) |
-| REVERSE_LANDSCAPE | 反向横向: 逆时针旋转 90 度        |
-| REVERSE_PORTRAIT  | 反向纵向: 旋转 180 度          |
+| REVERSE_LANDSCAPE | 反向横向: 逆时针旋转 90 度            |
+| REVERSE_PORTRAIT  | 反向纵向: 旋转 180 度                 |
 
 ### <a id="scaling"></a>Scaling（缩放）
 
-| 枚举值            | 描述                                |
-|----------------|-----------------------------------|
-| ACTUAL_SIZE    | 实际大小                              |
+| 枚举值         | 描述                                                        |
+|----------------|-------------------------------------------------------------|
+| ACTUAL_SIZE    | 实际大小                                                    |
 | SHRINK_TO_FIT  | 缩小以适应: 仅当 PDF 页面大于纸张时缩小，保持长宽比（默认） |
-| STRETCH_TO_FIT | 拉伸以适应: 强制填满纸张，可能会导致图像拉伸变形         |
-| SCALE_TO_FIT   | 缩放以适应: 无论大小，均缩放至完全符合纸张可打印区域       |
+| STRETCH_TO_FIT | 拉伸以适应: 强制填满纸张，可能会导致图像拉伸变形            |
+| SCALE_TO_FIT   | 缩放以适应: 无论大小，均缩放至完全符合纸张可打印区域        |
 
 ### <a id="subset"></a>Subset（子集）
 
-| 枚举值  | 描述       |
-|------|----------|
-| ALL  | 全部（默认）   |
-| ODD  | 奇数（移除偶数） |
-| EVEN | 偶数（移除奇数） |
+| 枚举值 | 描述             |
+|--------|------------------|
+| ALL    | 全部（默认）     |
+| ODD    | 奇数（移除偶数） |
+| EVEN   | 偶数（移除奇数） |
 
 ## 返回参数
 
 ### Printer
 
-| 参数名         | 类型     | 描述    |
-|-------------|--------|-------|
-| deviceID    | string | 设备ID  |
+| 参数名      | 类型   | 描述       |
+|-------------|--------|------------|
+| deviceID    | string | 设备ID     |
 | printerName | string | 打印机名称 |
 
 ### PaperSizesInfoType
 
-| 参数名         | 类型                                | 描述     |
-|-------------|-----------------------------------|--------|
-| printerName | string                            | 打印机名称  |
-| taskNumber  | number                            | 任务编号   |
-| status      | number                            | 状态码    |
-| statusMsg   | string                            | 状态信息   |
+| 参数名      | 类型                              | 描述         |
+|-------------|-----------------------------------|--------------|
+| printerName | string                            | 打印机名称   |
+| taskNumber  | number                            | 任务编号     |
+| status      | number                            | 状态码       |
+| statusMsg   | string                            | 状态信息     |
 | paperSizes  | [PaperSizeType[]](#paperSizeType) | 纸张尺寸列表 |
 
 ### <a id="paperSizeType"></a>PaperSizeType
 
-| 参数名       | 类型     | 描述     |
-|-----------|--------|--------|
+| 参数名    | 类型   | 描述       |
+|-----------|--------|------------|
 | height    | number | 纸张高度   |
-| kind      | number | 纸张ID   |
+| kind      | number | 纸张ID     |
 | paperName | string | 纸张名称   |
 | rawKind   | number | 原始类型ID |
 | width     | number | 纸张宽度   |
